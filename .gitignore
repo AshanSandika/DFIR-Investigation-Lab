@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/architecture.md
+!/docs/validation.md
+!/docs/review_checklist.md
+!/demo/
+/demo/*
+!/demo/verify_sample.py
+!/demo/sample.txt
+!/demo/sample_manifest.json
